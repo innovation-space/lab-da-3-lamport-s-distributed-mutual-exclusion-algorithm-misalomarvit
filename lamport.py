@@ -1,3 +1,4 @@
+
 class Process:
     def __init__(self, pid, env, total):
         self.pid = pid
